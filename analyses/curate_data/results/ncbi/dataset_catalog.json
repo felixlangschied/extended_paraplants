@@ -1,0 +1,75 @@
+{
+"apiVersion": "V2",
+"assemblies": [
+{
+  "files": [
+    {
+      "filePath": "assembly_data_report.jsonl",
+      "fileType": "DATA_REPORT",
+      "uncompressedLengthBytes": "18915"
+    }
+  ]
+},{
+  "accession": "GCA_003260385.1",
+  "files": [
+    {
+      "filePath": "GCA_003260385.1/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "8773181"
+    }
+  ]
+},{
+  "accession": "GCA_008636005.1",
+  "files": [
+    {
+      "filePath": "GCA_008636005.1/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "14714816"
+    }
+  ]
+},{
+  "accession": "GCA_050575125.1",
+  "files": [
+    {
+      "filePath": "GCA_050575125.1/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "15137033"
+    }
+  ]
+},{
+  "accession": "GCA_050575145.1",
+  "files": [
+    {
+      "filePath": "GCA_050575145.1/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "12654262"
+    }
+  ]
+},{
+  "accession": "GCA_050575165.1",
+  "files": [
+    {
+      "filePath": "GCA_050575165.1/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "15639582"
+    }
+  ]
+},{
+  "accession": "GCA_900332095.2",
+  "files": [
+    {
+      "filePath": "GCA_900332095.2/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "21473499"
+    }
+  ]
+},{
+  "accession": "GCA_945859915.1",
+  "files": [
+    {
+      "filePath": "GCA_945859915.1/protein.faa",
+      "fileType": "PROTEIN_FASTA",
+      "uncompressedLengthBytes": "27179426"
+    }
+  ]
+}]}
