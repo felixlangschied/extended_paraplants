@@ -1,0 +1,92 @@
+/home/worker/envs/sonicparanoid/lib/python3.12/site-packages/sonicparanoid/sonic_paranoid.py:13: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+Run START:	Thu Oct 16 10:59:39 2025
+SonicParanoid 2.0.8 will be executed with the following parameters:
+Run ID:	sp2_161025105939_default_24cpus_ml075
+Input directory: /home/felixl/PycharmProjects/extended_paraplants/milestones/data/proteomes
+Main output directory: /home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid
+Run directory: /home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid/runs/sp2_161025105939_default_24cpus_ml075
+Input proteomes:	38
+Alignment tool:	diamond
+Run mode:	default (Diamond [--very-sensitive])
+Threads:	24
+Minimum bitscore:	40
+Max length difference for in-paralogs:	0.75
+Ortholog merging threshold:	0.75
+MCL inflation:	1.50
+Alignments directory: /home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid/alignments/
+Pairwise tables directory: /home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid/runs/sp2_161025105939_default_24cpus_ml075/species_to_species_orthologs/
+Directory with ortholog groups: /home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid/runs/sp2_161025105939_default_24cpus_ml075/ortholog_groups/
+Pairwise tables database directory: /home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid/orthologs_db
+Perfom only graph-based orthology:	True
+Update run:	False
+Create query database indexes:	False
+Complete overwrite:	False
+Re-create ortholog tables:	False
+Memory per thread (Gigabytes):	20.99
+Minimum memory per thread (Gigabytes):	1.00
+Compress alignments:	True
+Compression level:	5
+SonicParanoid installation directory: /home/worker/envs/sonicparanoid/lib/python3.12/site-packages/sonicparanoid
+Installation type:	Python
+Python version: 3.12.10 | packaged by conda-forge | (main, Apr 10 2025, 22:21:13) [GCC 13.3.0]
+Python executables: /home/worker/envs/sonicparanoid/bin/python
+runID:	sp2_161025105939_default_24cpus_ml075
+
+For the 38 input species 703 combinations are possible.
+
+1444 Diamond alignments will be performed...
+Creating 38 Diamond databases...
+
+Diamond databases creation elapsed time (seconds):	2.664
+
+Performing 1444 alignment using Diamond...
+Elapsed time for all-vs-all alignments using Diamond (seconds):	24370.821
+
+Predicting 703 ortholog tables...
+Ortholog tables creation elapsed time (seconds):	252.844
+
+Creating ortholog groups using MCL clustering...
+Creating orthology matrixes...
+Ortholog matrixes creation elapsed time (seconds):	53.215
+
+Merging inparalog matrixes...
+Inparalogs merging elapsed time (seconds):	33.402
+
+Creating input matrix for MCL...
+MCL graph creation elapsed time (seconds):	72.620
+
+Running MCL...
+MCL execution elapsed time (seconds):	559.375
+
+Generating final output files...
+Elapsed time for the creation of final output (seconds):	51.536
+Ortholog groups creation elapsed time (seconds):	770.238
+
+Ortholog groups:	29279
+Single-copy ortholog groups:	7741
+
+The ortholog groups and related statistics are stored in the directory:
+/home/felixl/PycharmProjects/extended_paraplants/analyses/orthogroups/results/sonicparanoid/runs/sp2_161025105939_default_24cpus_ml075/ortholog_groups
+
+Total elapsed time (seconds):	25404.705
+
+CITATION INFO:
+Cosentino Salvatore, Sira Sriswasdi & Wataru Iwasaki. (2024),
+Genome Biology. volume 25, Article number: 195 (July 2024).
+DOI: https://doi.org/10.1186/s13059-024-03298-4
+
+Cosentino Salvatore & Wataru Iwasaki. (2019),
+Bioinformatics. Volume 35, Issue 1, 01 January 2019, Pages 149–151.
+DOI: https://doi.org/10.1093/bioinformatics/bty631
+
+
+INSTRUCTIONS:
+Find the user manual for SonicParanoid at
+https://gitlab.com/salvo981/sonicparanoid2/-/wikis/home
+
+
+CONTACT:
+Salvatore Cosentino:	salvo981@gmail.com  or  salvocos@k.u-tokyo.ac.jp
+Wataru Iwasaki:	iwasaki@k.u-tokyo.ac.jp
